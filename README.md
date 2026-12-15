@@ -56,7 +56,7 @@ agent/PartyCompanion.cs   ← 跑在玩游戏的 Windows 电脑上，用系统�
 - `docs/接口.md`：指令怎么写
 - `docs/钓鱼.md`：猛兽派对钓鱼从拿竿到卖鱼，以及踩过的坑
 - `AGENT.md`：给 AI 看的安装说明
-- `party-companion.pdf`：五页的小册子
+- `party-companion.pdf`：六页的小册子
 
 ## 来历
 
