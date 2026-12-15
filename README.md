@@ -30,7 +30,15 @@ agent/PartyCompanion.cs   ← 跑在玩游戏的 Windows 电脑上，用系统�
 - 截图在电脑本地截、缩小、拼好再传，越小越快（家里上传慢的话 640 宽大约 2～3 秒一张）。
 - 咬钩那一下只有一秒多，截图传回来再判断一定来不及，所以钓鱼是 `fish`：甩竿、盯头顶的黄色「!」、收线、看张力表，全在电脑本地做，几十毫秒看一眼。
 
-## 三步装好
+## 交给你的 AI 装
+
+把这句话发给你的 AI（Claude Code、Codex 这类能跑命令的）：
+
+> 请照 https://github.com/facc33176-rgb/party-companion/blob/main/AGENT.md 帮我装好 party-companion，装之前先跟我确认规矩。
+
+它会在服务器上起中转、告诉你在 Windows 上跑哪一行、连上以后自己测一遍。
+
+## 自己装：三步
 
 1. 服务器上：`cd relay && npm i ws && RELAY_TOKEN=给AI用的长口令 AGENT_KEY=给电脑用的长钥匙 node relay.js`，外面套 HTTPS（Cloudflare Tunnel、Caddy 都行）。
 2. Windows 上：把 `agent/` 两个文件拷过去，PowerShell 里跑
@@ -47,6 +55,8 @@ agent/PartyCompanion.cs   ← 跑在玩游戏的 Windows 电脑上，用系统�
 - `relay/relay.js`：中转，转发指令、存截图
 - `docs/接口.md`：指令怎么写
 - `docs/钓鱼.md`：猛兽派对钓鱼从拿竿到卖鱼，以及踩过的坑
+- `AGENT.md`：给 AI 看的安装说明
+- `party-companion.pdf`：五页的小册子
 
 ## 来历
 
